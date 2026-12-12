@@ -1,0 +1,32 @@
+{
+  "name": "shopledger",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/run.mjs dev",
+    "web": "vite --host 127.0.0.1",
+    "build": "tsc -b && vite build",
+    "core:test": "node scripts/run.mjs cargo test -p shopledger-core",
+    "check": "tsc -b && node scripts/run.mjs cargo clippy -p shopledger-core -p shopledger-dev -- -D warnings",
+    "desktop:dev": "node scripts/run.mjs desktop dev",
+    "desktop:build": "npm run build && node scripts/run.mjs desktop build",
+    "test:e2e": "python tests/e2e.py"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.10.1",
+    "@tauri-apps/plugin-dialog": "^2.6.0",
+    "lucide-react": "^0.577.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.10.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "prettier": "^3.10.2",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.1"
+  }
+}
