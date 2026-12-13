@@ -1,0 +1,10 @@
+[package]
+name = "shopledger-dev"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+shopledger-core = { path = "../core" }
+serde_json = "1"
+tiny_http = "0.12"
+base64 = "0.22"
