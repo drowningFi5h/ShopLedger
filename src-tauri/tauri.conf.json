@@ -1,0 +1,22 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "ShopLedger",
+  "version": "0.1.0",
+  "identifier": "in.shopledger.desktop",
+  "build": {
+    "beforeDevCommand": "npm run web",
+    "devUrl": "http://127.0.0.1:5173",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [{ "title": "ShopLedger", "width": 1440, "height": 920, "minWidth": 950, "minHeight": 650 }],
+    "security": { "csp": "default-src 'self'; connect-src ipc: http://ipc.localhost; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; frame-src blob:; base-uri 'self'" }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "shortDescription": "Offline shop billing and CA-ready digital records",
+    "icon": ["icons/icon.ico"],
+    "windows": { "webviewInstallMode": { "type": "offlineInstaller" }, "nsis": { "compression": "zlib" } }
+  }
+}
