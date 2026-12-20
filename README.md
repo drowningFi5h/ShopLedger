@@ -102,11 +102,3 @@ The interface and invoice renderer target English text with an embedded Noto San
 Sessions last eight hours and are held in memory; restarting requires sign-in. Owner credential recovery, account deactivation/reset UI, signed installers, automatic app updates, and a formal migration/restore drill on shop hardware remain commercial rollout work. Keep owner credentials and an external backup before a pilot.
 
 See [database design](docs/database.md), [accounting examples](docs/accounting.md), [API contract](docs/api.md), and [validation notes](docs/validation.md).
-
-## Three-day development plan
-
-- **Day 1:** Establish the workspace, database, double-entry ledger, inventory posting, sales exports, invoice PDFs, and backup recovery.
-- **Day 2:** Connect the preview API and build the application shell, billing, product, purchase, and party workflows.
-- **Day 3:** Complete reporting and business settings, package the desktop app, validate workflows, and document shop and accountant handoff.
-
-The initial 13 commits organize an existing working pilot into these three development phases. Their dates on 12-14 December 2026 are reconstructed for this initial import, rather than a record of when each feature was originally written.
