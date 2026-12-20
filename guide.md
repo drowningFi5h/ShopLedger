@@ -150,3 +150,9 @@ This version supports one billing PC per shop and quantity-based inventory with 
 Before entering live books, have a practising CA review sample bills and postings and test the shop's actual printer. Special tax workflows, including UTGST, cess, reverse charge, exports/SEZ, and mixed or exempt-supply billing, need further template validation. Backdated entries do not recalculate previously posted stock costs.
 
 For developer reference, see [database design](docs/database.md), [accounting rules](docs/accounting.md), and [validation notes](docs/validation.md).
+
+## Choosing an installer
+
+Use the compact setup for most Windows PCs. If WebView2 is missing, keep the PC online during installation so setup can download it. Day-to-day ShopLedger use remains offline.
+
+For a PC with no internet access, use the separate offline setup, which includes the complete WebView2 runtime and therefore takes substantially more space. Developers can build these variants with `npm run desktop:build` and `npm run desktop:build:offline`, respectively.

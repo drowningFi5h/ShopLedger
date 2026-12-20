@@ -17,6 +17,6 @@
     "targets": ["nsis"],
     "shortDescription": "Offline shop billing and CA-ready digital records",
     "icon": ["icons/icon.ico"],
-    "windows": { "webviewInstallMode": { "type": "offlineInstaller" }, "nsis": { "compression": "zlib" } }
+    "windows": { "webviewInstallMode": { "type": "embedBootstrapper" }, "nsis": { "compression": "lzma" } }
   }
 }

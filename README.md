@@ -102,3 +102,9 @@ The interface and invoice renderer target English text with an embedded Noto San
 Sessions last eight hours and are held in memory; restarting requires sign-in. Owner credential recovery, account deactivation/reset UI, signed installers, automatic app updates, and a formal migration/restore drill on shop hardware remain commercial rollout work. Keep owner credentials and an external backup before a pilot.
 
 See [database design](docs/database.md), [accounting examples](docs/accounting.md), [API contract](docs/api.md), and [validation notes](docs/validation.md).
+
+## Windows installer options
+
+`npm run desktop:build` creates the compact installer using LZMA compression. It includes the small Microsoft WebView2 bootstrapper and reuses WebView2 when already installed. A PC without WebView2 needs internet access during setup for a one-time runtime download. ShopLedger continues to operate offline after installation.
+
+`npm run desktop:build:offline` creates a fully offline installer that bundles the complete WebView2 runtime. This installer is substantially larger. Both commands write to the same NSIS output path; copy or rename each installer before building the other variant.
